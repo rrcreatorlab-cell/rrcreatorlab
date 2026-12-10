@@ -25,6 +25,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -56,6 +57,7 @@ export type Database = {
           question: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           answer: string
           created_at?: string
@@ -86,6 +88,7 @@ export type Database = {
           subtitle: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           badge_text?: string
           created_at?: string
@@ -123,6 +126,7 @@ export type Database = {
           price_min: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -158,6 +162,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -193,6 +198,7 @@ export type Database = {
           video_url: string
           website_url: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           aspect_ratio?: string
@@ -241,6 +247,7 @@ export type Database = {
           price_min: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -279,6 +286,7 @@ export type Database = {
           step_title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -311,6 +319,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -347,6 +356,7 @@ export type Database = {
           updated_at: string
           value: number
         }
+        ComputedFields: never
         Insert: {
           color?: string
           created_at?: string
@@ -381,9 +391,10 @@ export type Database = {
           image_url: string
           name: string
           role: string
-          socials: Json
+          socials: NonNullable<Json>
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           bio?: string
@@ -393,7 +404,7 @@ export type Database = {
           image_url?: string
           name: string
           role: string
-          socials?: Json
+          socials?: NonNullable<Json>
           updated_at?: string
         }
         Update: {
@@ -405,7 +416,7 @@ export type Database = {
           image_url?: string
           name?: string
           role?: string
-          socials?: Json
+          socials?: NonNullable<Json>
           updated_at?: string
         }
         Relationships: []
@@ -423,6 +434,7 @@ export type Database = {
           role: string
           website_url: string | null
         }
+        ComputedFields: never
         Insert: {
           company?: string
           created_at?: string
@@ -456,6 +468,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
