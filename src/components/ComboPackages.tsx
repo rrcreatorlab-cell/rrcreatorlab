@@ -2,7 +2,7 @@ import { Package, Rocket, Crown } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 import { Button } from "@/components/ui/button";
 
-const TOPMATE = "https://topmate.io/rrcreatorlab";
+const WHATSAPP = "https://wa.me/919483886270";
 
 const packages = [
   { title: "Starter Growth Package", price: "₹14,999", icon: Package, gradient: "from-primary to-blue-400" },
@@ -41,7 +41,7 @@ const ComboPackages = () => {
                   <h3 className="font-display text-xl font-bold mb-2">{p.title}</h3>
                   <div className="font-display text-3xl font-bold gradient-text mb-6">{p.price}</div>
                   <Button asChild className="w-full">
-                    <a href={TOPMATE} target="_blank" rel="noopener noreferrer">Get Started</a>
+                    <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">Get Started</a>
                   </Button>
                 </div>
               </AnimatedSection>

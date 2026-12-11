@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ExternalLink, Phone, Mail, Instagram, ArrowLeft, Calendar } from "lucide-react";
+import { ExternalLink, Phone, Mail, Instagram, ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -7,15 +7,7 @@ import SEO from "@/components/SEO";
 
 const LetsConnect = () => {
   const googleFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLSc7w7_crTXDPXa1Rz_2OOkAX7k_5jq88dEdLr8KiiaICcGh5g/viewform?usp=header";
-  const topmateUrl = "https://topmate.io/rrcreatorlab";
-
   const contactMethods = [
-    {
-      icon: Calendar,
-      title: "Book a Meeting",
-      value: "Free Consultation on Topmate",
-      href: topmateUrl
-    },
     {
       icon: Phone,
       title: "WhatsApp",
@@ -63,7 +55,7 @@ const LetsConnect = () => {
               Let's <span className="gradient-text">Connect</span>
             </h1>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Fill out our form to get started and meet the person behind RR Creator Lab.
+              Message us directly on WhatsApp, or use the form to tell us how we can help.
             </p>
           </div>
 

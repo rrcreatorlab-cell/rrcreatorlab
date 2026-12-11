@@ -8,10 +8,9 @@ import Services from "@/components/Services";
 import Process from "@/components/Process";
 import WhyUs from "@/components/WhyUs";
 import WhoWeWorkWith from "@/components/WhoWeWorkWith";
-import Team from "@/components/Team";
 import Founder from "@/components/Founder";
 import Testimonials from "@/components/Testimonials";
-import BookingSection from "@/components/BookingSection";
+import Contact from "@/components/Contact";
 import FAQ from "@/components/FAQ";
 
 import Footer from "@/components/Footer";
@@ -31,11 +30,10 @@ const Index = () => {
       <Services />
       <Process />
       <WhyUs />
-      <Team />
       <Founder />
       <WhoWeWorkWith />
       <Testimonials />
-      <BookingSection />
+      <Contact />
       <FAQ />
       
       <Footer />

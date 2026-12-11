@@ -2,7 +2,7 @@ import { Rocket, Building2, TrendingUp, MapPin, Check } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 import { Button } from "@/components/ui/button";
 
-const TOPMATE = "https://topmate.io/rrcreatorlab";
+const WHATSAPP = "https://wa.me/919483886270";
 
 const packages = [
   {
@@ -121,7 +121,7 @@ const PerformancePackages = () => {
                   </ul>
 
                   <Button asChild size="sm" className="mt-auto w-full">
-                    <a href={TOPMATE} target="_blank" rel="noopener noreferrer">Get Started</a>
+                    <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">Get Started</a>
                   </Button>
                 </div>
               </AnimatedSection>

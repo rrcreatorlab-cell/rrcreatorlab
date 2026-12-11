@@ -163,7 +163,7 @@ const Portfolio = () => {
           {/* CTA */}
           <AnimatedSection delay={400} className="text-center mt-12">
             <Button variant="gradient" size="xl" asChild>
-              <a href="https://topmate.io/rrcreatorlab" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/919483886270" target="_blank" rel="noopener noreferrer">
                 Get Similar Results
                 <ExternalLink className="ml-2 h-4 w-4" />
               </a>
@@ -248,7 +248,7 @@ const Portfolio = () => {
               </a>
             )}
             <Button variant="gradient" className="w-full" asChild>
-              <a href="https://topmate.io/rrcreatorlab" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/919483886270" target="_blank" rel="noopener noreferrer">
                 Get Similar Results
               </a>
             </Button>

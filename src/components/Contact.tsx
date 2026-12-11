@@ -21,15 +21,14 @@ const Contact = () => {
             </h2>
 
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto mb-8">
-              DM us on Instagram or send us an email to get started. 
-              We'd love to hear about your content goals and how we can help.
+              Tell us about your content goals. WhatsApp opens a direct chat, and you can also reach us by email or Instagram.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
               <Button variant="gradient" size="xl" asChild>
-                <a href="https://instagram.com/rrcreatorlab" target="_blank" rel="noopener noreferrer">
-                  <Instagram className="mr-2 h-5 w-5" />
-                  @rrcreatorlab
+                <a href="https://wa.me/919483886270" target="_blank" rel="noopener noreferrer">
+                  <MessageCircle className="mr-2 h-5 w-5" />
+                  WhatsApp +91 9483886270
                 </a>
               </Button>
               <Button variant="glass" size="xl" asChild>
@@ -38,11 +37,17 @@ const Contact = () => {
                   Email Us
                 </a>
               </Button>
+              <Button variant="glass" size="xl" asChild>
+                <a href="https://instagram.com/rrcreatorlab" target="_blank" rel="noopener noreferrer">
+                  <Instagram className="mr-2 h-5 w-5" />
+                  @rrcreatorlab
+                </a>
+              </Button>
             </div>
 
             <div className="flex items-center justify-center gap-2 text-muted-foreground text-sm">
               <ArrowRight className="h-4 w-4" />
-              <span>Quick response within 24 hours</span>
+              <span>Tap WhatsApp to start a direct conversation</span>
             </div>
           </div>
         </div>

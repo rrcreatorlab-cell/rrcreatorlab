@@ -2,7 +2,7 @@ import { Globe, Bot, BarChart3, Palette, Zap, Code2, Instagram, Youtube, Sparkle
 import AnimatedSection from "./AnimatedSection";
 import { Button } from "@/components/ui/button";
 
-const TOPMATE = "https://topmate.io/rrcreatorlab";
+const WHATSAPP = "https://wa.me/919483886270";
 
 const services = [
   { title: "Landing Page Development", price: "Starting From ₹4,999", icon: Globe, gradient: "from-primary to-blue-400" },
@@ -42,7 +42,7 @@ const DigitalServices = () => {
                   <h3 className="font-display text-lg font-bold mb-2">{s.title}</h3>
                   <p className="gradient-text font-semibold mb-4">{s.price}</p>
                   <Button asChild variant="outline" size="sm" className="mt-auto">
-                    <a href={TOPMATE} target="_blank" rel="noopener noreferrer">Get Started</a>
+                    <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">Get Started</a>
                   </Button>
                 </div>
               </AnimatedSection>

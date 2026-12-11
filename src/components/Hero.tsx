@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Calendar, Settings, ChevronLeft, ChevronRight } from "lucide-react";
+import { ArrowRight, MessageCircle, Settings, ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useAdminCheck } from "@/hooks/useAdminCheck";
 import { useEffect, useState, useCallback } from "react";
@@ -84,7 +84,7 @@ const Hero = () => {
   );
 
   const badgeText = heroData?.badge_text || "Content Growth & Social Media Management Studio";
-  const primaryCta = heroData?.primary_cta_text || "Book Free Consultation";
+  const primaryCta = "WhatsApp Us";
   const secondaryCta = heroData?.secondary_cta_text || "Get Started";
 
   const goToSlide = useCallback(
@@ -280,11 +280,11 @@ const Hero = () => {
           >
             <Button variant="hero" size="xl" asChild>
               <a
-                href="https://topmate.io/rrcreatorlab"
+                href="https://wa.me/919483886270"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <Calendar className="mr-2 h-5 w-5" />
+                <MessageCircle className="mr-2 h-5 w-5" />
                 {primaryCta}
               </a>
             </Button>
