@@ -75,22 +75,22 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-4">Services</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><a href="#services" className="hover:text-primary transition-colors">Content Strategy</a></li>
-              <li><a href="#services" className="hover:text-primary transition-colors">YouTube Management</a></li>
-              <li><a href="#services" className="hover:text-primary transition-colors">Instagram Management</a></li>
-              <li><a href="#services" className="hover:text-primary transition-colors">Video Editing</a></li>
-              <li><a href="#services" className="hover:text-primary transition-colors">Analytics & Tracking</a></li>
+              <li><a href="/#services" className="hover:text-primary transition-colors">Content Strategy</a></li>
+              <li><a href="/#services" className="hover:text-primary transition-colors">YouTube Management</a></li>
+              <li><a href="/#services" className="hover:text-primary transition-colors">Instagram Management</a></li>
+              <li><a href="/#services" className="hover:text-primary transition-colors">Video Editing</a></li>
+              <li><a href="/#services" className="hover:text-primary transition-colors">Analytics & Tracking</a></li>
             </ul>
           </div>
 
           <div>
             <h4 className="font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><a href="#services" className="hover:text-primary transition-colors">Services</a></li>
-              <li><a href="#process" className="hover:text-primary transition-colors">Parent Company: Alevoor Technologies</a></li>
-              <li><a href="#why-us" className="hover:text-primary transition-colors">Why Choose Us</a></li>
-              <li><a href="#clients" className="hover:text-primary transition-colors">Who We Work With</a></li>
-              <li><a href="#contact" className="hover:text-primary transition-colors">Contact</a></li>
+              <li><a href="/#services" className="hover:text-primary transition-colors">Services</a></li>
+              <li><a href="/#process" className="hover:text-primary transition-colors">Parent Company: Alevoor Technologies</a></li>
+              <li><a href="/#why-us" className="hover:text-primary transition-colors">Why Choose Us</a></li>
+              <li><a href="/#clients" className="hover:text-primary transition-colors">Who We Work With</a></li>
+              <li><a href="/#contact" className="hover:text-primary transition-colors">Contact</a></li>
             </ul>
           </div>
           </div>
